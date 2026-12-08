@@ -5,7 +5,7 @@ eventos: criar e editar eventos, locais e performers, acompanhar pedidos e pagam
 gerenciar usuários do painel e disparar e-mails.
 
 > Este é o repositório da **interface administrativa**. Ela não tem banco próprio: consome
-> a API do **[evianto-server](https://github.com/007-DA-ZUERA/evianto-server)**, que precisa
+> a API do **[evianto-server](https://github.com/leonardoag2026-beep/evianto-server)**, que precisa
 > estar rodando — a integração entre os dois está descrita em
 > [Integração com o server](#integração-com-o-server).
 
@@ -49,13 +49,13 @@ gerenciar usuários do painel e disparar e-mails.
 ### Requisitos
 
 - [Bun](https://bun.sh) 1.2+
-- O **[evianto-server](https://github.com/007-DA-ZUERA/evianto-server)** rodando (padrão:
+- O **[evianto-server](https://github.com/leonardoag2026-beep/evianto-server)** rodando (padrão:
   `http://localhost:3000`)
 
 ### Um comando
 
 ```bash
-git clone https://github.com/007-DA-ZUERA/evianto-backoffice.git
+git clone https://github.com/leonardoag2026-beep/evianto-backoffice.git
 cd evianto-backoffice
 ./setup.sh --start
 ```
