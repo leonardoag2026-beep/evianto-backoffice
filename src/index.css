@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@1,300..700&family=Gabriela&family=Imperial+Script&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nixie+One&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+@font-face {
+  font-family: 'Minerva Modern';
+  src: url('./assets/fonts/minerva-modern/MinervaModern Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Minerva Modern';
+  src: url('./assets/fonts/minerva-modern/MinervaModern Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Minerva Modern';
+  src: url('./assets/fonts/minerva-modern/MinervaModern Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Minerva Modern';
+  src: url('./assets/fonts/minerva-modern/MinervaModern Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  font-family: "Montserrat";
+
+  /* Primary Colors */
+  --primary-50: #e6f7fb;
+  --primary-100: #b3e7f2;
+  --primary-200: #80d7e9;
+  --primary-300: #4dc7e0;
+  --primary-400: #1392af;
+  --primary-500: #0f7a92;
+  --primary-600: #0b6275;
+  --primary-700: #074a58;
+  --primary-800: #03323b;
+
+  /* Primary Colors RGB */
+  --primary-rgb-50: 230, 247, 251;
+  --primary-rgb-100: 179, 231, 242;
+  --primary-rgb-200: 128, 215, 233;
+  --primary-rgb-300: 77, 199, 224;
+  --primary-rgb-400: 19, 146, 175;
+  --primary-rgb-500: 15, 122, 146;
+  --primary-rgb-600: 11, 98, 117;
+  --primary-rgb-700: 7, 74, 88;
+  --primary-rgb-800: 3, 50, 59;
+
+  /* Neutral Grey Colors */
+  --neutral-50: #f4f6fa;
+  --neutral-100: #c2c7d4;
+  --neutral-200: #8e98a8;
+  --neutral-300: #6a788e;
+  --neutral-400: #505b74;
+  --neutral-500: #35425b;
+  --neutral-600: #263248;
+  --neutral-700: #172337;
+  --neutral-800: #0c1626;
+
+  /* Neutral Grey Colors RGB */
+  --neutral-rgb-50: 244, 246, 250;
+  --neutral-rgb-100: 194, 199, 212;
+  --neutral-rgb-200: 142, 152, 168;
+  --neutral-rgb-300: 106, 120, 142;
+  --neutral-rgb-400: 80, 91, 116;
+  --neutral-rgb-500: 53, 66, 91;
+  --neutral-rgb-600: 38, 50, 72;
+  --neutral-rgb-700: 23, 35, 55;
+  --neutral-rgb-800: 12, 22, 38;
+
+  /* Font Sizes */
+  --fs-250: 1rem;
+  --fs-300: 1.2rem;
+  --fs-350: 1.4rem;
+  --fs-400: 1.6rem;
+  --fs-450: 1.8rem;
+  --fs-500: 2rem;
+  --fs-550: 2.4rem;
+  --fs-600: 2.8rem;
+  --fs-650: 3.2rem;
+  --fs-700: 4rem;
+  --fs-750: 4.8rem;
+  --fs-800: 5.6rem;
+  --fs-850: 6.4rem;
+  --fs-900: 7.2rem;
+
+  /* Spacing */
+  --spacing-4xs: 0.4rem;
+  --spacing-3xs: 0.8rem;
+  --spacing-2xs: 1.2rem;
+  --spacing-xs: 1.6rem;
+  --spacing-sm: 2rem;
+  --spacing-md: 2.4rem;
+  --spacing-lg: 3.2rem;
+  --spacing-xl: 4rem;
+  --spacing-2xl: 4.8rem;
+  --spacing-3xl: 5.6rem;
+  --spacing-4xl: 6.4rem;
+  --spacing-5xl: 7.2rem;
+
+  /* Shadows */
+  --shadow-200: 0 0.1rem 0.3rem hsla(0, 0%, 0%, 0.2);
+  --shadow-300: 0 0.4em 0.6rem hsla(0, 0%, 0%, 0.2);
+  --shadow-400: 0 0.5rem 1.5rem hsla(0, 0%, 0%, 0.2);
+  --shadow-500: 0 1rem 2.4rem hsla(0, 0%, 0%, 0.2);
+  --shadow-600: 0 1.5rem 3.5rem hsla(0, 0%, 0%, 0.2);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
